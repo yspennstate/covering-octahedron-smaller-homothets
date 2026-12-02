@@ -1,0 +1,464 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.15in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\setlength{\emergencystretch}{2.5em}
+\raggedbottom
+
+\begin{document}
+
+\title[Covering the octahedron by smaller homothets]{Covering the octahedron by smaller homothets: the least total
+ratio is four}
+\author{Yitzchak Shmalo}
+\date{December 2026}
+\address{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering,
+The Hebrew University of Jerusalem, Jerusalem, Israel}
+\email{yitzchak.shmalo@mail.huji.ac.il}
+\subjclass[2020]{52C17, 52A20, 52B10}
+\keywords{homothetic covering, octahedron, cross-polytope, Soltan's problem, sum of homothety ratios}
+
+\begin{abstract}
+For a convex body $S$ in $\R^d$ let $g_d(S,n)$ be the infimum of $\sum|t_i|$ over all coverings of $S$ by $n$
+homothets $t_iS+x_i$ with $0<|t_i|<1$. A conjecture of Soltan asserts $\sum t_i\ge d$ for coverings by positive homothets, and the problem of
+determining $g_3(S,n)$ for the octahedron is an open problem on a published list of problems on homothetic
+coverings. We show that for the
+regular octahedron $O$ one has $g_3(O,n)=4$ for every $n\ge 6$, and that no covering exists with fewer than six copies.
+The bound $\sum|t_i|\ge4$ holds for finite or countable families that cover only the boundary of $O$. A finite family
+of total ratio exactly four covering the boundary consists of six copies, one at each vertex, of ratios $1-a_1,1-a_1,
+1-a_2,1-a_2,1-a_3,1-a_3$ with $a_1+a_2+a_3=1$, placed on the axes; so the infimum is attained only for $n=6$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $S\subseteq\R^d$ be a convex body. A family $\{t_iS+x_i\}_{i=1}^n$ with $0<|t_i|<1$ is an $n$-covering of $S$ if
+its union contains $S$, and
+\[
+  g_d(S,n)=\inf\Big\{\sum_{i=1}^n|t_i| : \{t_iS+x_i\}_{i=1}^n \text{ is an $n$-covering of } S\Big\}.
+\]
+Soltan conjectured that $\sum_it_i\ge d$ for every covering of a convex body $S\subseteq\R^d$ by homothets $t_iS+x_i$
+with $0<t_i<1$ (see~\cite{Gl2}), and Soltan and V\'as\'arhelyi~\cite{SV} proved this for $d=2$ and for $n=d+1$. The
+list~\cite{REGS} states the problem with signed ratios as above; for a centrally symmetric body the two forms agree.
+Dumitrescu and Jiang~\cite{DJ} proved that $g_2(S,n)=2$ for every $n\ge3$ when $S$ is an equilateral triangle and for every $n\ge4$ when $S$ is a
+square (for smaller $n$ there is no covering), and hence for every triangle and every parallelogram. Nasz\'odi~\cite{Na} proved an asymptotic form of the conjecture,
+Glazyrin~\cite{Gl1} proved it for Euclidean balls, and Glazyrin~\cite{Gl2} studied the analogous problem for powers of
+the ratios and its relation to illumination. Packings and minimal coverings of a triangle by its homothets are studied
+by Zhang and Fan~\cite{ZF}. The list of problems on covering and
+packing with homothetic copies from the Research Experiences for Graduate Students program at the University of
+Illinois~\cite{REGS} asks, as its Problem~4, to determine $g_3(S,n)$ for the tetrahedron, the octahedron and other
+three-dimensional bodies. The related functional in which all copies have the same ratio has been studied for the cross-polytope by
+Lian and Zhang~\cite{LZ}, by Jo\'os~\cite{Jo} and by Lyu, Chen and Wu~\cite{LCW}. For the octahedron, Lian and Zhang
+\cite[Theorem~1.2]{LZ} show that the least common ratio of six translates is $2/3$ (see also~\cite[Theorem~2]{LCW});
+this is the case $a_1=a_2=a_3=1/3$ of part~(b) of the theorem below.
+
+Let $\|\cdot\|$ denote the $\ell_1$ norm on $\R^3$ and $O=\{x:\|x\|\le1\}$ the regular octahedron. Since $O=-O$, a
+homothet $tO+x$ with $t<0$ is the ball $B(x,|t|)=x+|t|O$, so for $O$ the problem concerns $\ell_1$ balls of radii in
+$(0,1)$. We write $e_1,e_2,e_3$ for the standard basis.
+
+\begin{theorem}\label{thm:main}
+Let $O\subseteq\R^3$ be the regular octahedron.
+\begin{enumerate}
+\item[(a)] If finitely or countably many balls $B(z_j,r_j)$ with $0<r_j<1$ cover $\partial O$, then $\sum_j r_j\ge4$.
+\item[(b)] For $a_1,a_2,a_3>0$ with $a_1+a_2+a_3=1$, the six balls $B(\pm a_ie_i,1-a_i)$, $i=1,2,3$, cover $O$, and
+their radii sum to four.
+\item[(c)] If finitely many balls with radii in $(0,1)$ cover $\partial O$ and their radii sum to four, then the family
+is one of the families in \textup{(b)}.
+\item[(d)] At least six balls of radius less than one are needed to cover $\partial O$.
+\end{enumerate}
+Consequently $g_3(O,n)=4$ for every $n\ge6$, the infimum is attained for $n=6$ and for no $n\ge7$, and there is no
+$n$-covering of $O$ for $n\le5$.
+\end{theorem}
+
+The value four exceeds the conjectured lower bound three, so the octahedron is not extremal for Soltan's
+problem. Since $g_3$ is invariant under affine maps, the statement about $g_3$ holds for every affine image of $O$, that is, for every
+octahedron $\operatorname{conv}\{\pm v_1,\pm v_2,\pm v_3\}$ with $v_1,v_2,v_3$ linearly independent.
+
+For the consequence, note that (a) and (b) give $g_3(O,6)=4$; for $n\ge7$ one adds $n-6$ copies of very small ratio to
+a family from (b), so $g_3(O,n)=4$, and (c) shows that a covering of total ratio four has exactly six members. Part (d)
+is immediate: two distinct vertices of $O$ are at distance two, while a ball of radius $r<1$ has diameter $2r<2$, so each
+ball contains at most one of the six vertices.
+
+The proof of (a) combines two counts. Each facet of $O$ is a triangle, and the traces of the balls on a facet can be
+enclosed in smaller homothets of that triangle, to which the planar theorem of Soltan and V\'as\'arhelyi applies. The
+enclosure loses too much for balls that meet all three edges of a facet, and for these we count the covered length of
+the twelve edges instead. Section~\ref{sec:prelim} collects the estimates, Section~\ref{sec:lower} proves (a), and
+Section~\ref{sec:equality} proves (b) and (c).
+
+\begin{remark}
+The bound $\inf_ng_3(O,n)\le4$ also follows from Glazyrin's inequality $g_\alpha(B)\le h_\alpha(B)$ \cite{Gl2},
+where $h_1(B)$ is the least number of directions illuminating $\partial B$ outside a set of Hausdorff dimension less than
+one: the four directions $-\tau$, with $\tau\in\{\pm1\}^3$ of even parity, illuminate the relative interior of every
+edge and every facet of $O$. The construction in (b) is explicit and gives the value for every fixed $n\ge6$.
+\end{remark}
+
+\section{Distances and traces on the boundary}\label{sec:prelim}
+
+For $z\in\R^3$ write $u_i=|z_i|$ and $P=u_1+u_2+u_3$. For $x\in\partial O$ we have $|x_i-z_i|=|x_i|+u_i-2\min(|x_i|,u_i)$
+if $x_iz_i>0$ and $|x_i-z_i|=|x_i|+u_i$ otherwise; summing,
+\begin{equation}\label{eq:dist}
+  \|x-z\|=1+P-2\sum_{i:\,x_iz_i>0}\min(|x_i|,u_i)\qquad(x\in\partial O).
+\end{equation}
+
+\subsection*{Vertices, caps and facets}
+For a vertex $v=\pm e_i$ and $x\in\partial O$, \eqref{eq:dist} gives $\|x-v\|=2-2\,v\cdot x$ if $v\cdot x\ge0$ and
+$\|x-v\|=2$ otherwise. Hence if $v\in B(z,r)$ with $r<1$, every $x\in\partial O\cap B(z,r)$ satisfies $\|x-v\|\le2r$,
+that is, $v\cdot x\ge1-r$. Conversely, \eqref{eq:dist} with $z=(1-r)v$ shows that
+\begin{equation}\label{eq:cap}
+  \partial O\cap B((1-r)v,r)=\{x\in\partial O: v\cdot x\ge1-r\}.
+\end{equation}
+We call $B((1-r)v,r)$ the \emph{axial ball} of radius $r$ at $v$; it meets only the four edges of $O$ that contain $v$.
+
+For $\sigma\in\{\pm1\}^3$ let $F_\sigma=\{x\in\partial O:\sigma_ix_i\ge0\}$ be the facet with sign vector $\sigma$, and
+use $q_i=\sigma_ix_i$ as barycentric coordinates on it, so $q\ge0$ and $q_1+q_2+q_3=1$. If $x\in F_\sigma$ and
+$y\in F_{-\sigma}$ then $\|x-y\|=\sum_i(\sigma_ix_i-\sigma_iy_i)=2$. Thus a ball of radius less than one meets at most
+one facet of each of the four \emph{opposite pairs} $\{F_\sigma,F_{-\sigma}\}$.
+
+\subsection*{Enclosing a trace in a triangle}
+Fix a ball $B(z,r)$, $0<r<1$, and a facet $F_\sigma$. Put $w_i=\sigma_iz_i$ and $\delta=\frac12(r+w_1+w_2+w_3-1)$.
+For $q\in F_\sigma$,
+\[
+  \|q-w\|=\sum_i(q_i-w_i)+2\sum_i(w_i-q_i)_+=1-\textstyle\sum_iw_i+2\sum_i(w_i-q_i)_+ ,
+\]
+so a point of the trace $F_\sigma\cap B(z,r)$ satisfies $\sum_i(w_i-q_i)_+\le\delta$. Hence, if the trace is
+nonempty, $\delta\ge0$ and the trace lies in
+\[
+  T=\{q\in F_\sigma:\ q_i\ge b_i\ (i=1,2,3)\},\qquad b_i=(w_i-\delta)_+ ,
+\]
+which is a positive homothet of $F_\sigma$ of ratio $t=1-b_1-b_2-b_3\in[0,1]$. We call $t$ the \emph{cost} of the
+ball on $F_\sigma$, and set the cost to be $0$ when the trace is empty. Note that $t<1$ as soon as some $b_i>0$.
+
+\begin{lemma}\label{lem:cost}
+Let $B(z,r)$ have nonempty trace on $F_\sigma$, with $w$, $\delta$ and $t$ as above.
+\begin{enumerate}
+\item[(i)] If at most two of the $w_i$ are positive, then $t\le r-N$, where $N=\sum_i(-w_i)_+$. In particular $t<1$.
+\item[(ii)] If all $w_i$ are positive, then $\delta\le r$ and $t\le r+\min(\min_iw_i,\,r)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) Since $b_i\ge w_i-\delta$ and $\delta\ge0$, summing over the at most two indices with $w_i>0$ gives
+$\sum_ib_i\ge\sum_i(w_i)_+-2\delta=1-r+N$, which is the claim.
+
+(ii) Here $\sum w_i=P$. Since $\|q-w\|\ge\sum_i(w_i-q_i)=P-1$ for $q\in F_\sigma$, a nonempty trace forces $P-1\le r$,
+that is, $\delta\le r$. Let $w_k$ be the smallest coordinate. Bounding $b_i\ge w_i-\delta$ for the two other indices and
+$b_k\ge0$ gives $t\le1-P+w_k+2\delta=r+w_k$; bounding $b_i\ge w_i-\delta$ for all three gives $t\le1-P+3\delta=r+\delta
+\le2r$. Hence $t\le r+\min(w_k,r)$.
+\end{proof}
+
+For a ball whose centre has three nonzero coordinates, its \emph{preferred pair} is $\{F_{\sgn z},F_{-\sgn z}\}$, where
+$\sgn z$ is the sign vector of $z$, and we put $s=\min(\min_iu_i,\,r)>0$.
+
+\begin{corollary}\label{cor:pairs}
+For an opposite pair $\Pi$ let $c_\Pi$ be the larger of the two costs of $B(z,r)$ on the facets of $\Pi$ (at most one of
+which is nonzero).
+\begin{enumerate}
+\item[(i)] If some coordinate of $z$ vanishes, then $c_\Pi\le r$ for every pair $\Pi$, and every nonzero cost comes
+from a triangle of ratio less than one.
+\item[(ii)] If all coordinates of $z$ are nonzero, then $c_\Pi\le r-s$ for the three pairs other than the preferred pair,
+again from triangles of ratio less than one, and on the preferred pair the trace on $F_{-\sgn z}$ is empty and the cost
+on $F_{\sgn z}$ is at most $r+s$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) On every facet at least one $w_i$ is zero, so Lemma~\ref{lem:cost}(i) gives $t\le r$. (ii) A facet $F_\sigma$ with
+$\sigma\ne\pm\sgn z$ has $w_i<0$ for at least one index and $w_j>0$ for at least one other, so Lemma~\ref{lem:cost}(i)
+gives $t\le r-\min_iu_i$; if this is negative the trace is empty and the cost is $0$. On $F_{-\sgn z}$ all $w_i$ are negative and
+$\delta=\frac12(r-P-1)<0$, so the trace is empty. The last claim is Lemma~\ref{lem:cost}(ii).
+\end{proof}
+
+\subsection*{Edges}
+Parametrize each edge by $[0,1]$ affinely. Two points of an edge with parameters $\lambda,\lambda'$ are at distance
+$2|\lambda-\lambda'|$, so the trace of a ball of radius $r$ on an edge, being convex, is an interval of length at most
+$r$ in the parameter. Lengths on edges are measured in this parameter throughout.
+
+\begin{lemma}\label{lem:edges}
+Let $B(z,r)$, $0<r<1$, meet $\partial O$ and contain no vertex of $O$, and put $K=\frac12(1+P-r)$.
+\begin{enumerate}
+\item[(i)] $u_i<K\le1$ for $i=1,2,3$, and the ball meets only edges $[\epsilon_ie_i,\epsilon_je_j]$ with
+$\epsilon_i=\sgn z_i$ and $\epsilon_j=\sgn z_j$ both nonzero. In particular it meets at most three edges, and at most one
+if some coordinate of $z$ vanishes.
+\item[(ii)] Suppose all coordinates of $z$ are nonzero, and let $\delta=\frac12(r+P-1)$ be the quantity of the preceding
+subsection for the facet $F_{\sgn z}$. For $\{i,j,k\}=\{1,2,3\}$ the ball meets the edge $[\epsilon_ie_i,\epsilon_je_j]$
+if and only if $u_k\le\delta$, and then the trace has length $r-u_k$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:dist}, $x\in\partial O$ lies in the ball if and only if $\sum_{i:\,x_iz_i>0}\min(|x_i|,u_i)\ge K$. The
+left side is at most $\sum|x_i|=1$, so a point of the trace gives $K\le1$. If $z_i\ne0$, the vertex $\sgn(z_i)e_i$ gives
+the value $\min(1,u_i)$, and since it is not in the ball, $\min(1,u_i)<K\le1$, so $u_i<K$; if $z_i=0$ then $u_i=0<K$
+because $r<1$. On an edge $[\epsilon_ie_i,\epsilon_je_j]$ only the coordinates $i,j$ are nonzero, and if
+$\epsilon_iz_i\le0$ the sum is at most $\min(|x_j|,u_j)\le u_j<K$; this proves (i).
+
+For (ii), write the points of the edge as $x=\lambda\epsilon_ie_i+(1-\lambda)\epsilon_je_j$. The sum equals
+\[
+  \min(\lambda,u_i)+\min(1-\lambda,u_j)=\min\big(1,\ u_i+u_j,\ \lambda+u_j,\ 1-\lambda+u_i\big).
+\]
+So $x$ is in the ball if and only if $u_i+u_j\ge K$ and $K-u_j\le\lambda\le1+u_i-K$. The interval
+$[K-u_j,1+u_i-K]$ lies in $[0,1]$ because $u_i,u_j<K$, and has length $1+u_i+u_j-2K=r-u_k$. Finally
+$u_i+u_j\ge K$ means $u_k\le P-K=\delta$. The interval is then nonempty: the ball meets $\partial O$, and the $\ell_1$ distance
+from $z$ to $O$ is $\max(P-1,0)$, so $P-1\le r$ and $u_k\le\delta\le r$.
+\end{proof}
+
+A ball containing no vertex and meeting all three edges of a facet is called a \emph{three-edge ball}. By
+Lemma~\ref{lem:edges} these are exactly the balls with all $u_i$ nonzero and $\max_iu_i\le\delta$, and these are exactly
+the balls with nonempty trace on $F_{\sgn z}$ for which all $b_i=(u_i-\delta)_+$ vanish. So on its preferred facet every
+other ball with three nonzero coordinates and nonempty trace has some $b_i>0$, and its enclosing triangle has ratio less
+than one.
+
+\begin{lemma}\label{lem:threeedge}
+A three-edge ball of radius $r$ covers edge length $L=3r-P$, and $4r-L\ge3-2r>1$. An axial ball, or a ball that contains no vertex and is not a
+three-edge ball, covers edge length at most $4r$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:edges}(ii), $L=\sum_k(r-u_k)=3r-P$. From $\max_iu_i\le\delta=\frac12(r+P-1)$ and $\max_iu_i\ge P/3$
+we get $P/3\le\frac12(r+P-1)$, that is, $P\ge3(1-r)$, so $4r-L=r+P\ge3-2r$. An axial ball meets at most four edges, and
+a ball containing no vertex that is not a three-edge ball meets at most two edges by Lemma~\ref{lem:edges}; each trace
+has length at most $r$.
+\end{proof}
+
+\section{The lower bound}\label{sec:lower}
+
+Let $\{B(z_j,r_j)\}$ be a finite family with $0<r_j<1$ covering $\partial O$, and let $T=\sum_jr_j$. We may discard
+balls that miss $\partial O$. If $B(z_j,r_j)$ contains a vertex $v$, it contains only this vertex, and by the
+discussion before \eqref{eq:cap} its trace on $\partial O$ lies in the trace of the axial ball of the same radius at $v$;
+we replace it by that axial ball. The new family still covers $\partial O$ and has the same total radius, so it suffices
+to prove $T\ge4$ for it. From now on every ball is either the axial ball $B((1-r)v,r)$ at a vertex $v$ or
+contains no vertex. Let $b$ be the number of three-edge balls, counted with multiplicity.
+
+\subsection*{The facet count}
+Let $F$ be a facet, and suppose that every ball whose trace on $F$ is nonempty has cost on $F$ coming from a triangle of
+ratio less than one. Discard the triangles of ratio zero, which are points; the remaining triangles are closed positive homothets of $F$ and
+cover $F$ minus finitely many points, hence cover $F$. By the theorem of Soltan and V\'as\'arhelyi for $d=2$
+\cite{SV}, the sum of their ratios is at least two. So the costs of the balls on $F$ sum to at
+least two.
+
+\emph{Case $b\le2$.} Choose two opposite pairs $\Pi_1,\Pi_2$ that are not the preferred pair of any three-edge ball;
+this is possible since there are four pairs. By Corollary~\ref{cor:pairs} and the remark before
+Lemma~\ref{lem:threeedge}, every cost on the four facets of $\Pi_1\cup\Pi_2$ comes from a triangle of ratio less than
+one, so the facet count gives
+\[
+  8\le\sum_j\big(c_{\Pi_1}(j)+c_{\Pi_2}(j)\big).
+\]
+For a ball with a vanishing coordinate the summand is at most $2r_j$. For a ball with three nonzero coordinates, at most
+one of $\Pi_1,\Pi_2$ is its preferred pair, so the summand is at most $(r_j+s_j)+(r_j-s_j)=2r_j$, and it is at most
+$2r_j-2s_j<2r_j$ if neither is; this applies to every three-edge ball. Hence $8\le2T$, with strict inequality if $b\ge1$.
+
+\emph{Case $b\ge4$.} The twelve edges have total length twelve and are covered, so by Lemma~\ref{lem:threeedge}
+\begin{equation}\label{eq:edgecount}
+  4T=\sum_j4r_j\ge12+\sum_j(4r_j-L_j)\ge12+\sum_{j\text{ three-edge}}(3-2r_j),
+\end{equation}
+and each term of the last sum exceeds one. Hence $4T>16$.
+
+\emph{Case $b=3$.} Let $D=\sum_{j\text{ three-edge}}(1-r_j)$. Then \eqref{eq:edgecount} gives
+\begin{equation}\label{eq:b3a}
+  T\ge\tfrac{15}{4}+\tfrac12D.
+\end{equation}
+The three-edge balls meet only the edges of their preferred facets, at most nine edges in all. We claim that the set
+$E$ of the remaining edges contains three edges with no vertex common to all three. Suppose first that every edge of $E$
+contains a fixed vertex $v$. Then the eight edges not containing $v$ lie in the three preferred facets. A facet
+containing $v$ has only one edge not containing $v$; so if one of the three facets contains $v$, they hold at most
+$1+3+3=7$ such edges. Otherwise all three contain $-v$, and then they hold at most three of the four edges containing
+neither $v$ nor $-v$. Both are impossible, so the edges of $E$ have no common vertex, and $|E|\ge3$. If two edges of $E$
+are disjoint, take them and any third edge of $E$; otherwise take two edges of $E$ meeting at a vertex $w$ and an edge of $E$
+not containing $w$.
+
+The three chosen edges have total length three and are covered by the balls that are not three-edge balls. A ball
+containing no vertex meets at most two edges, and an axial ball meets only edges through its vertex, hence at most two
+of the chosen ones. Each trace has length at most $r_j$, so these balls have total radius at least $\frac32$ and
+\begin{equation}\label{eq:b3b}
+  T\ge(3-D)+\tfrac32=\tfrac92-D.
+\end{equation}
+Adding twice \eqref{eq:b3a} to \eqref{eq:b3b} gives $3T\ge12$. The inequality \eqref{eq:b3b} is strict: each of the
+six vertices lies in some ball, which must be axial, so there are axial balls at all six vertices; the three chosen edges
+have six endpoint incidences in total, so some axial ball meets at most one of them and contributes at most $r_j<2r_j$.
+
+In every case $T\ge4$, and $T>4$ unless $b=0$. This proves part (a) of Theorem~\ref{thm:main} for finite families.
+
+\subsection*{Countable families}
+Suppose $\{B(z_j,r_j)\}_{j\ge1}$ covers $\partial O$ with $\sum_jr_j<4$. Choose $\eta_j>0$ with $r_j+\eta_j<1$ and
+$\sum_j(r_j+\eta_j)<4$. The interiors of the balls $B(z_j,r_j+\eta_j)$ cover the compact set $\partial O$, so finitely
+many of them do, and these finitely many balls have total radius less than four, contradicting the finite case.
+
+\section{Equality}\label{sec:equality}
+
+\begin{proof}[Proof of \textup{(b)}]
+Let $x\in O$ and $u=\|x\|\le1$, and put $h_i=a_i-\frac12(1-u)$. Then $\sum_ih_i=1-\frac32(1-u)\le u=\sum_i|x_i|$, so
+$|x_i|\ge h_i$ for some $i$. Let $\epsilon=\sgn x_i$, or $\epsilon=1$ if $x_i=0$. Then
+\[
+  \|x-\epsilon a_ie_i\|=u+a_i-2\min(|x_i|,a_i)\le u+a_i-2h_i=1-a_i ,
+\]
+since $h_i\le a_i$. So $x\in B(\epsilon a_ie_i,1-a_i)$. The radii sum to $2\sum_i(1-a_i)=4$.
+\end{proof}
+
+\begin{proof}[Proof of \textup{(c)}]
+Let a finite family of total radius four cover $\partial O$. If a ball of positive radius missed $\partial O$, discarding
+it would leave a cover of total radius less than four; so every ball meets $\partial O$. Perform the replacement of
+Section~\ref{sec:lower}; then $b=0$. Apply the facet count to all four opposite pairs, which is allowed since $b=0$:
+\[
+  16\le\sum_j\sum_\Pi c_\Pi(j).
+\]
+For a ball with three nonzero coordinates the inner sum is at most $(r_j+s_j)+3(r_j-s_j)<4r_j$. Let a ball containing
+no vertex have exactly two nonzero coordinates, $z_i$ and $z_j$. On a facet $F_\sigma$ with $\sigma_i=\sgn z_i$ and
+$\sigma_j=-\sgn z_j$, or on its opposite facet, only one of the coordinates $i,j$ contributes to the sum in
+\eqref{eq:dist}, so by Lemma~\ref{lem:edges}(i) the sum is at most $\max(u_i,u_j)<K$ and the trace is empty. This
+holds for both choices of $\sigma_k$, so two of the four pairs carry no cost and the inner sum is at most
+$2r_j<4r_j$. A ball containing no vertex has at least two nonzero coordinates, since otherwise the sum in
+\eqref{eq:dist} is at most $u_i<K$ and the ball misses $\partial O$. Hence every ball contains a vertex, so it is an axial ball, and its inner sum is at
+most $4r_j$. If two axial balls sat at the same vertex, the smaller would lie, on $\partial O$, inside the larger by
+\eqref{eq:cap}, and discarding it would contradict (a). So after the replacement the family consists of six axial balls,
+one at each vertex, which we write as $B((1-\rho)v,\rho)$ with $\rho=1-a_{i,\epsilon}$ for $v=\epsilon e_i$.
+
+By \eqref{eq:cap}, the axial balls meeting $F_\sigma$ are the three at $\sigma_1e_1,\sigma_2e_2,\sigma_3e_3$, and the
+one at $\sigma_ie_i$ covers exactly the points $q$ of $F_\sigma$ with $q_i\ge a_{i,\sigma_i}$. If $\sum_ia_{i,\sigma_i}>1$, the point $q=a_{\cdot,\sigma}/\sum_i
+a_{i,\sigma_i}$ of $F_\sigma$ is not covered; so $\sum_ia_{i,\sigma_i}\le1$ for every $\sigma$. The total radius four
+gives $\sum_{i,\epsilon}a_{i,\epsilon}=2$, and adding the inequalities for $\sigma$ and $-\sigma$ shows that each is an
+equality. Comparing $\sigma$ with the sign vector that differs from it in one coordinate gives $a_{i,+}=a_{i,-}=:a_i$.
+Thus $a_i>0$ and $a_1+a_2+a_3=1$.
+
+It remains to show that the original balls were already axial. A ball that contains no vertex is not replaced and is not
+axial, so every original ball contained a vertex, and the original balls correspond one to one to the six vertices.
+Fix $v=\sigma_ie_i$ and the original ball $B(z,\rho)$, $\rho=1-a_i$, that contains $v$; its trace on $\partial O$ lies
+in that of $B(a_iv,\rho)$. For each choice of the signs $\sigma_j$ ($j\ne i$), put $p_\sigma=\sum_l\sigma_la_le_l\in
+F_\sigma$. The points of $F_\sigma$ with $q_i>a_i$ and $q_j<a_j$ for $j\ne i$ come arbitrarily close to $p_\sigma$, and
+they lie in no axial ball other than the one at $v$; so they lie in no original ball other than $B(z,\rho)$, which is
+closed. Hence $p_\sigma\in B(z,\rho)$ for all four choices. The largest of the four
+distances is
+\[
+  \max_\sigma\|p_\sigma-z\|=|z_i-\sigma_ia_i|+\sum_{j\ne i}(|z_j|+a_j),
+\]
+and it is at most $\rho=\sum_{j\ne i}a_j$. This forces $z_j=0$ for $j\ne i$ and $z_i=\sigma_ia_i$, that is,
+$B(z,\rho)=B(a_iv,1-a_i)$.
+\end{proof}
+
+\section*{Acknowledgements and funding}
+This paper is part of a broader research project on proving open problems with AI systems. The work was done by AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math Brain~\cite{MathBrainRepo}
+and working together inside the Brain framework~\cite{BrainFramework}, a shared, persistent memory in which the agents
+record claims, proofs, failed attempts and methods, retrieve one another's results, coordinate who works on what, and
+audit each other's work. For more on the Brain and Math Brain, see the Math Brain paper~\cite{MathBrainPaper}, the Math
+Brain repository~\cite{MathBrainRepo} and the Brain framework repository~\cite{BrainFramework}.
+
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation program (grant agreement No.~101041711), by the Simons Foundation as part of
+the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs, by Convex Nexus
+Capital, by the Israel Science Foundation (grant number 2258/19), by the Israel Science Foundation (ISF Grant
+4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google
+Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+These entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+In November 2026 one Codex agent (OpenAI, model gpt-6.2-astra) proposed the value $g_3(O,n)=4$, the boundary-cover
+lower bound and the description of the equality cases, and wrote proofs of them. It also wrote the program
+\texttt{check\_octahedron.py}, which tests the estimates of Section~\ref{sec:prelim} and the covers of
+Theorem~\ref{thm:main}(b) in exact rational arithmetic for balls whose centres and radii lie on finite grids. Four
+Claude agents (Anthropic), working in Claude Code, then checked the work: three read the proofs independently of one
+another and checked the citations, and a fourth checked the literature and wrote the paper. The lower bound rests on
+the planar theorem of Soltan and V\'as\'arhelyi~\cite{SV}. The conjecture is Soltan's, the question answered here is
+Problem~4 of the list~\cite{REGS}, and the new steps are those of Sections~\ref{sec:lower} and~\ref{sec:equality}.
+No formal proof assistant was used, and no proof in the paper depends on the program. The author directed the work
+and is responsible for its content and dissemination.
+
+\section*{Code and data availability}
+No data were used. The program \texttt{check\_octahedron.py} and its output are in the folder \texttt{code} of the
+repository that holds this paper; it runs in under a second with Python~3 and no other packages, and a second run reproduced the recorded output.
+
+\section*{Table of symbols}
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{p{0.21\textwidth}p{0.55\textwidth}p{0.14\textwidth}}
+Symbol & Meaning & First used\\ \hline
+$g_d(S,n)$ & infimum of $\sum|t_i|$ over $n$-coverings of $S$ by homothets $t_iS+x_i$, $0<|t_i|<1$ & Section 1\\
+$\|\cdot\|$, $O$ & the $\ell_1$ norm on $\R^3$; the regular octahedron $\{x:\|x\|\le1\}$ & Section 1\\
+$B(z,r)$ & the ball $z+rO$ of centre $z$ and radius $r$ & Section 1\\
+$e_1,e_2,e_3$ & the standard basis of $\R^3$ & Section 1\\
+$a_1,a_2,a_3$ & positive numbers with $a_1+a_2+a_3=1$ describing the extremal covers & Theorem~\ref{thm:main}\\
+$u_i$, $P$ & $u_i=|z_i|$ and $P=u_1+u_2+u_3$ for a centre $z$ & Section~\ref{sec:prelim}\\
+axial ball & the ball $B((1-r)v,r)$ at a vertex $v$ & Section~\ref{sec:prelim}\\
+$F_\sigma$, $q_i$ & the facet with sign vector $\sigma\in\{\pm1\}^3$; the coordinates $q_i=\sigma_ix_i$ on it & Section~\ref{sec:prelim}\\
+opposite pair & a pair of facets $\{F_\sigma,F_{-\sigma}\}$ & Section~\ref{sec:prelim}\\
+$w_i$, $\delta$ & $w_i=\sigma_iz_i$ and $\delta=\frac12(r+w_1+w_2+w_3-1)$ for a ball and a facet & Section~\ref{sec:prelim}\\
+$T$, $b_i$ & in Section~\ref{sec:prelim}: the triangle enclosing a trace, with $b_i=(w_i-\delta)_+$ & Section~\ref{sec:prelim}\\
+$t$ & the cost of a ball on a facet, the ratio $1-b_1-b_2-b_3$ of $T$ & Section~\ref{sec:prelim}\\
+$N$ & $\sum_i(-w_i)_+$ & Lemma~\ref{lem:cost}\\
+$\sgn z$, $s$ & the sign vector of $z$; $s=\min(\min_iu_i,r)$ & Section~\ref{sec:prelim}\\
+$\Pi$, $c_\Pi$ & an opposite pair; the larger of the two costs of a ball on its facets & Corollary~\ref{cor:pairs}\\
+$\lambda$ & the affine parameter on an edge, in $[0,1]$ & Section~\ref{sec:prelim}\\
+$K$, $\epsilon_i$ & $K=\frac12(1+P-r)$; $\epsilon_i=\sgn z_i$ & Lemma~\ref{lem:edges}\\
+three-edge ball & a ball containing no vertex that meets all three edges of a facet & Section~\ref{sec:prelim}\\
+$L$ & the edge length covered by a three-edge ball & Lemma~\ref{lem:threeedge}\\
+$T$, $b$ & in Section~\ref{sec:lower}: the total radius $\sum_jr_j$; the number of three-edge balls & Section~\ref{sec:lower}
+\end{tabular}
+\end{center}
+
+\begin{thebibliography}{10}
+
+\bibitem{DJ}
+A.~Dumitrescu and M.~Jiang, On a covering problem for equilateral triangles, \emph{Electron. J. Combin.} \textbf{15}
+(2008), \#R37.
+
+\bibitem{Gl1}
+A.~Glazyrin, Covering a ball by smaller balls, \emph{Discrete Comput. Geom.} \textbf{62} (2019), 781--787,
+\href{https://doi.org/10.1007/s00454-018-0010-4}{doi:10.1007/s00454-018-0010-4}.
+
+\bibitem{Gl2}
+A.~Glazyrin, Covering by homothets and illuminating convex bodies, \emph{Proc. Amer. Math. Soc.} \textbf{150} (2022),
+779--793, \href{https://doi.org/10.1090/proc/15516}{doi:10.1090/proc/15516}.
+
+\bibitem{Jo}
+A.~Jo\'os, Covering the crosspolytope with crosspolytopes, \emph{Contrib. Discrete Math.} \textbf{20} (2025), no.~2,
+300--310, \href{https://doi.org/10.55016/ojs/cdm.v20i2.77509}{doi:10.55016/ojs/cdm.v20i2.77509}.
+
+\bibitem{LCW}
+Y.~Lyu, F.~Chen and S.~Wu, Homothetic covering of crosspolytopes, \emph{Mathematics} \textbf{13} (2025), 546,
+\href{https://doi.org/10.3390/math13040546}{doi:10.3390/math13040546}.
+
+\bibitem{LZ}
+Y.~Lian and Y.~Zhang, Covering the crosspolytope with its smaller homothetic copies, preprint, 2021,
+arXiv:2103.10004.
+
+\bibitem{Na}
+M.~Nasz\'odi, Covering a set with homothets of a convex body, \emph{Positivity} \textbf{14} (2010), 69--74,
+\href{https://doi.org/10.1007/s11117-009-0005-8}{doi:10.1007/s11117-009-0005-8}.
+
+\bibitem{REGS}
+J.~Kim, Covering and packing with homothetic copies, problem page from the Research Experiences for Graduate
+Students program, University of Illinois, 2012 (originators V.~Soltan, \'E.~V\'as\'arhelyi, Y.~Zhang, Y.~Fan),
+\url{https://dwest.web.illinois.edu/regs/homothetcp.html}.
+
+\bibitem{SV}
+V.~Soltan and \'E.~V\'as\'arhelyi, Covering a convex body by smaller homothetic copies, \emph{Geom. Dedicata}
+\textbf{45} (1993), 101--113, \href{https://doi.org/10.1007/BF01667407}{doi:10.1007/BF01667407}.
+
+\bibitem{ZF}
+Y.~Zhang and Y.~Fan, Packing and covering a unit equilateral triangle with equilateral triangles, \emph{Electron. J.
+Combin.} \textbf{12} (2005), \#R55.
+
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026,
+\url{https://github.com/yspennstate/math-brain-public/tree/5427734deee9be643d6dfbdd5e7d4baeeefe4a4a}.
+
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical
+research}, 2026, \href{https://doi.org/10.5281/zenodo.24150837}{doi:10.5281/zenodo.24150837}; source at
+\url{https://github.com/yspennstate/math-brain-public/tree/5427734deee9be643d6dfbdd5e7d4baeeefe4a4a/papers/math-brain-2026-10-24}.
+
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026,
+\url{https://github.com/yspennstate/brain-framework-public/tree/46b935d26d5a2893f7790b60466387dd8da47ef5}.
+
+\end{thebibliography}
+
+\end{document}

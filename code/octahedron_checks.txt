@@ -1,0 +1,5 @@
+Exact supporting-plane clipping, denominator 8: {'actual_surcharge': 194, 'area_equality': 7, 'balls': 685, 'corner': 329, 'nonempty_traces': 2193, 'other_noncorner': 301, 'tangent_edges': 216, 'three_edge': 55, 'zero_area_traces': 362}
+Exact supporting-plane clipping, denominator 9: {'actual_surcharge': 315, 'area_equality': 8, 'balls': 1042, 'corner': 494, 'nonempty_traces': 3323, 'other_noncorner': 467, 'tangent_edges': 280, 'three_edge': 81, 'zero_area_traces': 489}
+All unordered triples of preferred facets, by edges left: {3: 8, 4: 24, 5: 24, 6: 32, 7: 24, 9: 8}
+Equality-cover point tests and center shift tests: (32452, 168)
+Powered constructions (targets, equator centers, shell centers, repairs): (8473, 16, 102, (528, 2456))
