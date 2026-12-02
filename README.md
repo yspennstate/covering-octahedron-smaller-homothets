@@ -3,6 +3,8 @@
 Yitzchak Shmalo, Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and
 Engineering, The Hebrew University of Jerusalem.
 
+Zenodo: https://doi.org/10.5281/zenodo.24756486
+
 For a convex body S in R^d let g_d(S, n) be the infimum of the sum of |t_i| over all coverings of S by n homothets
 t_i S + x_i with 0 < |t_i| < 1. A conjecture of Soltan asserts that the sum of the t_i is at least d for coverings by
 positive homothets, and determining g_3(S, n) for the octahedron is Problem 4 of a published list of problems on
